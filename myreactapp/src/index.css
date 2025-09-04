@@ -1,0 +1,116 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Todo Container */
+.todolist {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 400px;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Heading */
+.todolist h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Input and Add Button */
+.todolist input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  outline: none;
+  font-size: 15px;
+  margin-right: 10px;
+}
+
+.todolist .add-button {
+  background: #4cafef;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.todolist .add-button:hover {
+  background: #3a91d8;
+}
+
+/* Task List */
+.todolist ol {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+.todolist li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.todolist li:hover {
+  transform: translateX(4px);
+  background: #f1f1f1;
+}
+
+.todolist .text {
+  flex-grow: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Buttons */
+.todolist button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.delete-button {
+  background: #ff6b6b;
+  color: white;
+}
+.delete-button:hover {
+  background: #e63946;
+}
+
+.move-button {
+  background: #6c63ff;
+  color: white;
+}
+.move-button:hover {
+  background: #524bdf;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
